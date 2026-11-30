@@ -15,3 +15,5 @@ airflow/logs/
 *.duckdb.wal
 # OS
 .DS_Store
+dbt/profiles.yml
+dbt/
