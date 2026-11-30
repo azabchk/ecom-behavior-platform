@@ -72,6 +72,14 @@ cd ecom_dbt && dbt run
 # 5. Or run everything with Airflow: DAG ecom_behavior_daily, daily 06:00, http://localhost:8080
 ```
 
+## Dashboard (Metabase)
+
+Live dashboard built on the warehouse — funnel KPIs, funnel by stage, events by type, and top products abandoned in cart:
+
+![Metabase dashboard](docs/metabase-dashboard.png)
+
+Run Metabase locally from the infra compose file and open http://localhost:3000 (dashboard "E-commerce User Behavior").
+
 ## Key queries
 
 ```sql
