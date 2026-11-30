@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: staging
+    database: retail
+    schema: staging
+    tables:
+      - name: events
+      - name: products

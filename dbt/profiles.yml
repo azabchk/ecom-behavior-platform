@@ -1,0 +1,13 @@
+# This file tells dbt how to connect to the Postgres warehouse
+ecom_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5433
+      user: retail_user
+      password: retail_pass
+      dbname: retail
+      schema: staging
+      threads: 4
